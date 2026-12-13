@@ -1,0 +1,81 @@
+{
+  "analysis_id": "product-demo",
+  "game_id": "space",
+  "start": "2026-11-01",
+  "end": "2026-11-09",
+  "dataset": {
+    "id": "days",
+    "source": "internal",
+    "origin": "synthetic",
+    "currency": "RUB",
+    "timezone": "Europe/Moscow",
+    "complete": true,
+    "coverage_start": "2026-11-01",
+    "coverage_end": "2026-11-09",
+    "minor_per_major": 100
+  },
+  "registrations": {
+    "space:p1": "2026-11-01",
+    "space:p2": "2026-11-01",
+    "space:p3": "2026-11-02",
+    "space:p4": "2026-11-08",
+    "space:p5": "2026-11-09"
+  },
+  "days": [
+    {
+      "player_id": "space:p1",
+      "day": "2026-11-01",
+      "revenue": "0.00"
+    },
+    {
+      "player_id": "space:p1",
+      "day": "2026-11-02",
+      "revenue": "100.00"
+    },
+    {
+      "player_id": "space:p1",
+      "day": "2026-11-08",
+      "revenue": "50.00"
+    },
+    {
+      "player_id": "space:p2",
+      "day": "2026-11-01",
+      "revenue": "0.00"
+    },
+    {
+      "player_id": "space:p2",
+      "day": "2026-11-03",
+      "revenue": "0.00"
+    },
+    {
+      "player_id": "space:p3",
+      "day": "2026-11-02",
+      "revenue": "200.00"
+    },
+    {
+      "player_id": "space:p3",
+      "day": "2026-11-03",
+      "revenue": "0.00"
+    },
+    {
+      "player_id": "space:p3",
+      "day": "2026-11-09",
+      "revenue": "0.00"
+    },
+    {
+      "player_id": "space:p4",
+      "day": "2026-11-08",
+      "revenue": "0.00"
+    },
+    {
+      "player_id": "space:p4",
+      "day": "2026-11-09",
+      "revenue": "0.00"
+    },
+    {
+      "player_id": "space:p5",
+      "day": "2026-11-09",
+      "revenue": "0.00"
+    }
+  ]
+}

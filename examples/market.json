@@ -1,0 +1,311 @@
+{
+  "analysis_id": "market-demo",
+  "as_of": "2026-12-10T12:00:00+03:00",
+  "monetization": "paid",
+  "currency": "USD",
+  "region": "US",
+  "price_source": "SteamDB",
+  "price_min": "0",
+  "price_max": "25",
+  "window_days": 30,
+  "max_age_days": 30,
+  "groups": [
+    [
+      "SteamDB",
+      "price",
+      "v1"
+    ],
+    [
+      "SteamDB",
+      "ccu",
+      "v1"
+    ],
+    [
+      "Gamalytic",
+      "sales",
+      "v1"
+    ]
+  ],
+  "games": [
+    {
+      "id": "a",
+      "name": "Синтетический конкурент A",
+      "release_date": "2026-11-01",
+      "monetization": "paid",
+      "approved": true,
+      "selection_reason": "Одобрено для синтетического примера"
+    },
+    {
+      "id": "b",
+      "name": "Синтетический конкурент B",
+      "release_date": "2026-10-01",
+      "monetization": "paid",
+      "approved": true,
+      "selection_reason": "Одобрено для синтетического примера"
+    },
+    {
+      "id": "c",
+      "name": "Синтетический конкурент C",
+      "release_date": "2026-09-01",
+      "monetization": "paid",
+      "approved": true,
+      "selection_reason": "Одобрено для синтетического примера"
+    },
+    {
+      "id": "d",
+      "name": "Синтетический конкурент D",
+      "release_date": "2026-11-01",
+      "monetization": "paid",
+      "approved": true,
+      "selection_reason": "Одобрено для синтетического примера"
+    },
+    {
+      "id": "e",
+      "name": "Синтетический конкурент E",
+      "release_date": "2026-10-01",
+      "monetization": "free_to_play",
+      "approved": true,
+      "selection_reason": "Одобрено для синтетического примера"
+    },
+    {
+      "id": "f",
+      "name": "Синтетический конкурент F",
+      "release_date": "2026-10-01",
+      "monetization": "paid",
+      "approved": false,
+      "selection_reason": "Одобрено для синтетического примера"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "steam_old",
+      "source": "SteamDB",
+      "obtained_at": "2026-12-05T12:00:00+03:00",
+      "origin": "synthetic"
+    },
+    {
+      "id": "steam_new",
+      "source": "SteamDB",
+      "obtained_at": "2026-12-09T12:00:00+03:00",
+      "origin": "synthetic"
+    },
+    {
+      "id": "gama",
+      "source": "Gamalytic",
+      "obtained_at": "2026-12-09T12:00:00+03:00",
+      "origin": "synthetic"
+    },
+    {
+      "id": "reviews",
+      "source": "Steam",
+      "obtained_at": "2026-12-09T12:00:00+03:00",
+      "origin": "synthetic"
+    }
+  ],
+  "observations": [
+    {
+      "id": "a_price",
+      "game_id": "a",
+      "dataset_id": "steam_new",
+      "metric": "price",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "10",
+      "region": "US",
+      "currency": "USD",
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "a_ccu",
+      "game_id": "a",
+      "dataset_id": "steam_new",
+      "metric": "ccu",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "50",
+      "region": null,
+      "currency": null,
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "a_sales30",
+      "game_id": "a",
+      "dataset_id": "gama",
+      "metric": "sales",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "100",
+      "region": null,
+      "currency": null,
+      "is_estimate": true,
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30"
+    },
+    {
+      "id": "b_price",
+      "game_id": "b",
+      "dataset_id": "steam_new",
+      "metric": "price",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "20",
+      "region": "US",
+      "currency": "USD",
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "b_ccu",
+      "game_id": "b",
+      "dataset_id": "steam_new",
+      "metric": "ccu",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "100",
+      "region": null,
+      "currency": null,
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "b_sales30",
+      "game_id": "b",
+      "dataset_id": "gama",
+      "metric": "sales",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "200",
+      "region": null,
+      "currency": null,
+      "is_estimate": true,
+      "period_start": "2026-10-01",
+      "period_end": "2026-10-30"
+    },
+    {
+      "id": "c_price",
+      "game_id": "c",
+      "dataset_id": "steam_new",
+      "metric": "price",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "0",
+      "region": "US",
+      "currency": "USD",
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "c_ccu",
+      "game_id": "c",
+      "dataset_id": "steam_new",
+      "metric": "ccu",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "0",
+      "region": null,
+      "currency": null,
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "c_sales30",
+      "game_id": "c",
+      "dataset_id": "gama",
+      "metric": "sales",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": "0",
+      "region": null,
+      "currency": null,
+      "is_estimate": true,
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30"
+    },
+    {
+      "id": "d_price",
+      "game_id": "d",
+      "dataset_id": "steam_new",
+      "metric": "price",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": null,
+      "region": "US",
+      "currency": "USD",
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "d_ccu",
+      "game_id": "d",
+      "dataset_id": "steam_new",
+      "metric": "ccu",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": null,
+      "region": null,
+      "currency": null,
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    },
+    {
+      "id": "d_sales30",
+      "game_id": "d",
+      "dataset_id": "gama",
+      "metric": "sales",
+      "observed_at": "2026-12-09T10:00:00+03:00",
+      "value": null,
+      "region": null,
+      "currency": null,
+      "is_estimate": true,
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30"
+    },
+    {
+      "id": "a_old_price",
+      "game_id": "a",
+      "dataset_id": "steam_old",
+      "metric": "price",
+      "observed_at": "2026-12-05T10:00:00+03:00",
+      "value": "99",
+      "region": "US",
+      "currency": "USD",
+      "is_estimate": false,
+      "period_start": null,
+      "period_end": null
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "game_id": "a",
+      "dataset_id": "reviews",
+      "external_id": "r1",
+      "published_at": "2026-12-01T10:00:00+03:00",
+      "text": "Учебный отзыв: трудное прохождение и неудобный интерфейс",
+      "topics": [
+        "difficulty",
+        "ui",
+        "ui"
+      ]
+    },
+    {
+      "id": "r2",
+      "game_id": "a",
+      "dataset_id": "reviews",
+      "external_id": "r2",
+      "published_at": "2026-12-01T10:00:00+03:00",
+      "text": "Учебный отзыв: неудобный интерфейс",
+      "topics": [
+        "ui"
+      ]
+    },
+    {
+      "id": "r3",
+      "game_id": "b",
+      "dataset_id": "reviews",
+      "external_id": "r3",
+      "published_at": "2026-12-01T10:00:00+03:00",
+      "text": "Учебный отзыв без разметки",
+      "topics": null
+    }
+  ]
+}
