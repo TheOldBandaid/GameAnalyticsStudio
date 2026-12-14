@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 *.class
 *-result.json
+.venv/
+output/
+.env
